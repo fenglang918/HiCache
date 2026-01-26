@@ -53,20 +53,13 @@ pip install -e ".[all]"
 
 ## 📖 Usage
 
-### FLUX (Single GPU)
-
-```bash
-# Recommended: use the unified launcher even for single GPU
-bash RUN/multi_gpu_launcher.sh --backend flux --mode HiCache --gpus 0 \
-  --prompt_file resources/prompts/prompt.txt --output_dir outputs/hicache
-```
-
 ### Unified Launcher (Single / Multi-GPU)
 
 #### FLUX
 
 ```bash
-bash RUN/multi_gpu_launcher.sh --backend flux --mode HiCache --gpus 0,1 \
+# Single GPU: --gpus 0 ; Multi GPU: --gpus 0,1
+bash RUN/multi_gpu_launcher.sh --backend flux --mode HiCache --gpus 0 \
   --prompt_file resources/prompts/prompt.txt --output_dir outputs/hicache
 ```
 
