@@ -20,6 +20,7 @@
 - **Multi-Backend Support** — FLUX, Qwen-Image, Qwen-Image-Edit, Chipmunk-Flux
 - **Flexible Deployment** — Single GPU & Multi-GPU launcher included
 - **Easy Integration** — Simple `pip install -e ".[all]"` setup
+- **Paper** — arXiv: https://arxiv.org/abs/2508.16984
 
 > [!NOTE]
 > Model weights / checkpoints are **not** included in this repository.
