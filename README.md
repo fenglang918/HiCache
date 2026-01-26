@@ -1,7 +1,15 @@
 <p align="center">
   <h1 align="center">HiCache</h1>
   <p align="center">
-    <em>Hermite Polynomial-based Feature Cache for Accelerated Diffusion Sampling</em>
+    <em>A Plug-in Scaled-Hermite Upgrade for Taylor-Style Cache-then-Forecast Diffusion Acceleration</em>
+  </p>
+  <p align="center">
+    <a href="https://arxiv.org/abs/2508.16984"><img src="https://img.shields.io/badge/arXiv-2508.16984-b31b1b.svg" alt="arXiv"></a>
+    <a href="./LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0-blue.svg" alt="License"></a>
+    <a href="https://iclr.cc/Conferences/2026"><img src="https://img.shields.io/badge/ICLR-2026-blueviolet.svg" alt="ICLR 2026"></a>
+  </p>
+  <p align="center">
+    English | <a href="./README_CN.md">简体中文</a>
   </p>
   <p align="center">
     <a href="#quick-start">Quick Start</a> •
@@ -14,16 +22,29 @@
 
 ---
 
+## 📄 Abstract
+
+Diffusion models have achieved remarkable success in content generation but suffer from prohibitive computational costs due to iterative sampling. While recent feature caching methods tend to accelerate inference through temporal extrapolation, these methods still suffer from severe quality loss due to the failure in modeling the complex dynamics of feature evolution. 
+
+To solve this problem, this paper presents **HiCache** (**H**erm**i**te Polynomial-based Feature **Cache**), a training-free acceleration framework that fundamentally improves feature prediction by aligning mathematical tools with empirical properties. Our key insight is that feature derivative approximations in Diffusion Transformers exhibit multivariate Gaussian characteristics, motivating the use of Hermite polynomials—the potentially theoretically optimal basis for Gaussian-correlated processes. Besides, we introduce a **dual-scaling mechanism** that ensures numerical stability while preserving predictive accuracy, which is also effective when applied standalone to TaylorSeer.
+
+Extensive experiments demonstrate HiCache's superiority: achieving **5.55× speedup** on FLUX.1-dev while exceeding baseline quality, maintaining strong performance across text-to-image, video generation, and super-resolution tasks. Moreover, HiCache can be naturally added to the previous caching methods to enhance their performance, *e.g.*, improving ClusCa from 0.9480 to 0.9840 in terms of image rewards.
+
+---
+
 ## ✨ Features
 
 - **HiCache Acceleration** — Hermite polynomial-based feature caching for efficient diffusion sampling
 - **Multi-Backend Support** — FLUX, Qwen-Image, Qwen-Image-Edit, Chipmunk-Flux
 - **Flexible Deployment** — Single GPU & Multi-GPU launcher included
 - **Easy Integration** — Simple `pip install -e ".[all]"` setup
-- **Paper** — arXiv: https://arxiv.org/abs/2508.16984
 
 > [!NOTE]
 > Model weights / checkpoints are **not** included in this repository.
+
+> [!TIP]
+> **TODO**
+> - [ ] Release Inf-DiT super-resolution acceleration code
 
 ---
 
