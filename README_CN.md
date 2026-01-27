@@ -14,6 +14,7 @@
   <p align="center">
     <a href="#快速开始">快速开始</a> •
     <a href="#支持的后端">支持的后端</a> •
+    <a href="#背后的故事">背后的故事</a> •
     <a href="#使用方法">使用方法</a> •
     <a href="#实验结果">实验结果</a> •
     <a href="#开源协议">开源协议</a>
@@ -45,6 +46,22 @@
 > [!TIP]
 > **待办事项**
 > - [ ] 发布基于 Inf-DiT 的超分辨率加速代码
+
+---
+
+## 🧩 背后的故事
+
+这篇 HiCache，是我人生第一篇顶会“一作”。科研是一场充满不确定性的延迟满足：工作在 2025 年 7 月底做完，先投 AAAI 被拒，随后改投 ICLR，并在 Rebuttal 之后最终被 ICLR 2026 接收；仅“做完 → 榜上有名”，往往就会隔着大半年。
+
+HiCache 背后，也是我从「保研复旦金融专硕」到「申请 AI 普博 / AI 预备博士生」的故事下半场。2025 年 3 月起我决定放弃就业、转向申博，并开始在张老师 EPIC Lab 实习；在研一下仍有金融课程的情况下，我长期在复旦（爱久公寓/邯郸）与上交徐汇之间奔波通勤。那段时间实验室的伙伴与氛围，给了我继续走下去的支撑。
+
+在此之前，我也经历过从金融转向工程：大三保研后为了量化/研究等需求补齐计算机能力，花了七八个月自学后端开发，并在大四暑假去字节做过后端开发实习；这段经历也让我更清楚自己想走的方向。
+
+在工作层面，HiCache 也“差点不会诞生”：它来自一个可能会被师弟（郑世康）抛弃的 Hermite 方向 PlanB。我们先做 TaylorSeer 的超分加速，在视频模型上反复碰壁后转向更强的缓存预测算法；世康实验出 FOCA 与 Hermite 两条线，最终选择主推 FOCA。彼时我面临“必须拿到一作来申请 AI 普博”的压力；在张老师的启发下，我把 Hermite 的思路补齐并做了关键创新（例如 HiCache 的基函数双重缩放 trick），于是从 Hermite 诞生了 HiCache。同期我们也在四个月内完成两篇顶会工作：FOCA（AAAI 中稿）与 HiCache（AAAI 被拒后转投 ICLR 并接收）。
+
+更多个人经历与科研路径记录（FinTechMath）：
+- 知乎文章：<https://zhuanlan.zhihu.com/p/1999383695040213067>
+- 小红书帖子：<https://www.xiaohongshu.com/discovery/item/6977f8e20000000021029ef5?source=webshare&xhsshare=pc_web&xsec_token=ABpAzypbjtoTrduA2sdYDFRliw8EG3UeRJmUN4Q1f2aIU=&xsec_source=pc_share>
 
 ---
 
