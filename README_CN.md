@@ -59,10 +59,6 @@ HiCache 背后，也是我从「保研复旦金融专硕」到「申请 AI 普�
 
 在工作层面，HiCache 也“差点不会诞生”：它来自一个可能会被师弟（郑世康）抛弃的 Hermite 方向 PlanB。我们先做 TaylorSeer 的超分加速，在视频模型上反复碰壁后转向更强的缓存预测算法；世康实验出 FOCA 与 Hermite 两条线，最终选择主推 FOCA。彼时我面临“必须拿到一作来申请 AI 普博”的压力；在张老师的启发下，我把 Hermite 的思路补齐并做了关键创新（例如 HiCache 的基函数双重缩放 trick），于是从 Hermite 诞生了 HiCache。同期我们也在四个月内完成两篇顶会工作：FOCA（AAAI 中稿）与 HiCache（AAAI 被拒后转投 ICLR 并接收）。
 
-更多个人经历与科研路径记录（FinTechMath）：
-- 知乎文章：<https://zhuanlan.zhihu.com/p/1999383695040213067>
-- 小红书帖子：<https://www.xiaohongshu.com/discovery/item/6977f8e20000000021029ef5?source=webshare&xhsshare=pc_web&xsec_token=ABpAzypbjtoTrduA2sdYDFRliw8EG3UeRJmUN4Q1f2aIU=&xsec_source=pc_share>
-
 ---
 
 ## 🚀 快速开始
