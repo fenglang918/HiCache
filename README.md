@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <h1 align="center">HiCache</h1>
   <p align="center">
@@ -64,7 +66,7 @@ Technically, HiCache almost didn’t happen: it grew out of a PlanB Hermite dire
 ## 🚀 Quick Start
 
 ```bash
-# Create and activate virtual environment
+# Create and activate virtual environment (Python 3.10 or later required)
 python3.10 -m venv .venv
 source .venv/bin/activate
 
